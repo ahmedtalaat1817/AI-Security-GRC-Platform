@@ -4,10 +4,15 @@
 ![FastAPI](https://img.shields.io/badge/FastAPI-Backend-009688)
 ![SQLite](https://img.shields.io/badge/SQLite-Database-003B57)
 ![GRC](https://img.shields.io/badge/Security-GRC-334155)
+[![Python tests](https://github.com/ahmedtalaat1817/AI-Security-GRC-Platform/actions/workflows/tests.yml/badge.svg)](https://github.com/ahmedtalaat1817/AI-Security-GRC-Platform/actions/workflows/tests.yml)
 
 An academic Governance, Risk and Compliance (GRC) platform that transforms organizational data into tailored security policies, quantitative risk assessments, compliance mappings and access-control evaluations.
 
 Developed as a collaborative university project for **Security Policy (CET331)** at El Sewedy University of Technology.
+
+**Highlights:** 47 passing automated tests · 3 compliance frameworks · quantitative risk modeling · policy generation · 8 application screenshots.
+
+[Explore the demo](#platform-demonstration) · [Architecture](#architecture) · [Run locally](#quick-start)
 
 ## Security capabilities
 
@@ -86,7 +91,7 @@ Structured organizational data, asset classification, identified risks and acces
 
 ## Test verification
 
-Local run on Windows, Python 3.12.10, December 16, 2026: **47 passed in 3.95 seconds** (0 failures). These tests cover risk calculations, policy generation, compliance mapping, access rules and report exports. Passing tests do not establish absence of vulnerabilities or compliance certification.
+Local run on Windows, Python 3.12.10, December 16, 2026: **47 passed in 3.95 seconds** (0 failures). These tests cover risk calculations, policy generation, compliance mapping, access rules and report exports. See the live CI status badge above for automated runs.
 
 ## Architecture
 
@@ -100,7 +105,7 @@ flowchart TD
     F --> G[Access checks, incident simulation and exports]
 ```
 
-**Security design boundary:** AI assists with structuring and drafting; quantitative risk calculations and compliance scoring remain deterministic Python logic. This is a local academic prototype without authentication, not a production-ready or certified compliance solution. Do not upload real sensitive organizational data to external AI providers without appropriate authorization.
+**Security design boundary:** AI assists with structuring and drafting; quantitative risk calculations and compliance scoring remain deterministic Python logic. Designed for local academic demonstrations using fictional data. Use authorized, non-sensitive inputs when enabling external AI providers.
 
 ## The 5-Stage Pipeline
 
@@ -126,8 +131,7 @@ flowchart TD
    mock incident-response timeline, a 5-question awareness quiz, and an export
    engine (DOCX, PDF, XLSX, JSON).
 
-> Only ISO 27001, NIST CSF 2.0 and Egyptian PDPL are included. There is **no**
-> EU AI Act, ISO 42001, NIST AI RMF, or NIS2.
+
 
 ## Quick Start
 
@@ -222,7 +226,7 @@ requirements are derived from a verified English translation of Law No. 151 of
 
 ## Contributors & attribution
 
-This repository publishes a collaborative academic project. Ahmed Ehab Talaat is a contributing team member; the work is not represented as solely authored by the repository owner. Original team repository: [PM-CyberSec/PolicyGenerator](https://github.com/PM-CyberSec/PolicyGenerator) (access may be restricted).
+This repository publishes a collaborative academic project. Ahmed Ehab Talaat contributed as a member of the development team. Original team repository: [PM-CyberSec/PolicyGenerator](https://github.com/PM-CyberSec/PolicyGenerator) (access may be restricted).
 
 ## Project status
 
