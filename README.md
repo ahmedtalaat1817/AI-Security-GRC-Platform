@@ -1,11 +1,39 @@
-# AI Security Policy Generator & Risk Pipeline
+# AI Security GRC Platform
 
-An academic, end-to-end pipeline that turns one organization's raw data into a
-tailored, ISO-aligned **Security Policy Pack**. Same tool + different raw data =
-a different, fully recalculated policy pack.
+![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB)
+![FastAPI](https://img.shields.io/badge/FastAPI-Backend-009688)
+![SQLite](https://img.shields.io/badge/SQLite-Database-003B57)
+![GRC](https://img.shields.io/badge/Security-GRC-334155)
 
-Built with **Python FastAPI + SQLite** backend and **vanilla HTML/CSS/JS**
-frontend. No React, no Docker, no login.
+An academic Governance, Risk and Compliance (GRC) platform that transforms organizational data into tailored security policies, quantitative risk assessments, compliance mappings and access-control evaluations.
+
+Developed as a collaborative university project for **Security Policy (CET331)** at El Sewedy University of Technology.
+
+## Security capabilities
+
+| Domain | Implementation |
+| --- | --- |
+| Risk assessment | 5×5 risk matrix, probability models, financial exposure and residual risk |
+| Security controls | Budget-constrained control selection and effectiveness assessment |
+| Compliance | ISO/IEC 27001:2022, NIST CSF 2.0 and Egyptian PDPL mapping |
+| Policy automation | Risk-driven security policies and operational procedures with human review |
+| Access governance | Role/resource access matrix and automated access-rule checks |
+| Incident readiness | Simulated incident-response timeline and awareness quiz |
+| AI integration | Optional OpenAI or Gemini for data structuring and drafting; offline deterministic fallback |
+
+## Architecture
+
+```mermaid
+flowchart TD
+    A[Organization data] --> B[AI or offline data cleaning]
+    B --> C[Human schema review]
+    C --> D[Deterministic risk engine and control selection]
+    D --> E[Compliance mapping]
+    E --> F[Security policy pack]
+    F --> G[Access checks, incident simulation and exports]
+```
+
+**Security design boundary:** AI assists with structuring and drafting; quantitative risk calculations and compliance scoring remain deterministic Python logic. This is a local academic prototype without authentication, not a production-ready or certified compliance solution. Do not upload real sensitive organizational data to external AI providers without appropriate authorization.
 
 ## The 5-Stage Pipeline
 
@@ -75,7 +103,7 @@ scores — those are always deterministic Python in `backend/risk_engine/`.
 ## Project Structure
 
 ```
-AI_Policy_Generator/
+AI-Security-GRC-Platform/
 ├── backend/
 │   ├── main.py               # FastAPI app (pipeline endpoints)
 │   ├── config.py             # Configuration (frameworks, scales, budget)
@@ -124,3 +152,11 @@ Two fictional organizations ship in `data/samples/`:
 All sample data is fictional and for educational purposes only. Egyptian PDPL
 requirements are derived from a verified English translation of Law No. 151 of
 2020 (ILO NATLEX EGY111246) — this is an academic aid, not legal advice.
+
+## Contributors & attribution
+
+This repository publishes a collaborative academic project. Ahmed Ehab Talaat is a contributing team member; the work is not represented as solely authored by the repository owner. Original team repository: [PM-CyberSec/PolicyGenerator](https://github.com/PM-CyberSec/PolicyGenerator) (access may be restricted).
+
+## Project status
+
+Educational prototype. Automated test files are included; test results are not asserted here. Compliance mappings are learning aids, not certification or legal advice.
