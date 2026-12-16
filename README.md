@@ -35,6 +35,55 @@ The following results were observed locally using the fictional **NileCart E-Com
 | Generated policy documents | 4 |
 | Access-rule checks | 6/6 passed |
 
+## Platform demonstration
+
+Real screenshots from the local application using fictional sample data.
+
+### Risk and probability engine
+
+Quantitative risk assessment, risk matrix, financial exposure and budget-aware control selection.
+
+![Risk and probability engine](docs/screenshots/03-risk-engine.png)
+
+### Data ingestion and security context
+
+Structured organizational data, asset classification, identified risks and access roles.
+
+<details>
+<summary>View data ingestion and asset analysis</summary>
+
+![Data cleaning](docs/screenshots/01-data-cleaning.png)
+
+![Assets, risks and roles](docs/screenshots/02-assets-risks-roles.png)
+
+</details>
+
+### Compliance mapping
+
+![ISO 27001 mapping](docs/screenshots/04-iso-mapping.png)
+
+<details>
+<summary>View NIST CSF and Egyptian PDPL mappings</summary>
+
+![NIST and PDPL mappings](docs/screenshots/05-nist-pdpl.png)
+
+</details>
+
+### Security policy generation
+
+![Generated security policy pack](docs/screenshots/06-policy-pack.png)
+
+### Access governance and incident readiness
+
+![Access control tests and incident simulation](docs/screenshots/07-access-incident.png)
+
+<details>
+<summary>View awareness quiz and report exports</summary>
+
+![Security awareness and exports](docs/screenshots/08-awareness-export.png)
+
+</details>
+
 ## Test verification
 
 Local run on Windows, Python 3.12.10, December 16, 2026: **47 passed in 3.95 seconds** (0 failures). These tests cover risk calculations, policy generation, compliance mapping, access rules and report exports. Passing tests do not establish absence of vulnerabilities or compliance certification.
