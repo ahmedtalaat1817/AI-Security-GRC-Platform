@@ -21,6 +21,24 @@ Developed as a collaborative university project for **Security Policy (CET331)**
 | Incident readiness | Simulated incident-response timeline and awareness quiz |
 | AI integration | Optional OpenAI or Gemini for data structuring and drafting; offline deterministic fallback |
 
+## Demonstration results
+
+The following results were observed locally using the fictional **NileCart E-Commerce** sample, not a real-world security assessment.
+
+| Metric | Demo result |
+| --- | ---: |
+| Average inherent / residual risk | 13 / 5.6 |
+| Calculated risk reduction | 56.9% |
+| Annual loss expectancy | EGP 465,000 |
+| Security controls selected | 6 (EGP 29,000 of EGP 30,000) |
+| Compliance mappings | 31 across 3 frameworks |
+| Generated policy documents | 4 |
+| Access-rule checks | 6/6 passed |
+
+## Test verification
+
+Local run on Windows, Python 3.12.10, December 16, 2026: **47 passed in 3.95 seconds** (0 failures). These tests cover risk calculations, policy generation, compliance mapping, access rules and report exports. Passing tests do not establish absence of vulnerabilities or compliance certification.
+
 ## Architecture
 
 ```mermaid
@@ -159,4 +177,4 @@ This repository publishes a collaborative academic project. Ahmed Ehab Talaat is
 
 ## Project status
 
-Educational prototype. Automated test files are included; test results are not asserted here. Compliance mappings are learning aids, not certification or legal advice.
+Educational prototype. Automated tests passed in the documented local run above. Compliance mappings are learning aids, not certification or legal advice.
